@@ -1,7 +1,7 @@
-# Software Requirements Specification
-## for
-# Tech and Science Fest
-### Version 1.0 approved
-### Prepared by Zharkynai Maratova
+# Спецификация требований к программному обеспечению
+## для
+# "Tech and Science Fest"
+### Утвержденная версия 2.0
+### Подготовлено Жаркынай Маратовой
 ### AIN-1-18
 ### 06.11.2019
